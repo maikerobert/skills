@@ -2,6 +2,10 @@
 
 This project follows [semantic versioning](https://semver.org/).
 
+## 1.6.0 (2026-12-31)
+
+- **Metas 10 Anos** (new, in Portuguese): an interview the AI runs with the user in three steps (life ten years from now, dreams, goals for the next twelve months), one question at a time, ending in a one-page plan. Goals must depend only on the person and be measurable. Works pasted into any chat assistant or installed as a skill. Based on the three-step method by Tom Corley.
+
 ## 1.5.0 (2026-10-27)
 
 - **Landing Page Standard** (new): ten blocks worked in order (buyer and awareness stage, first screen, proof at least as strong as the promise, objections in order, calls to action, pricing, signup flow, visual, speed, measurement), with a gate on the message architecture before any design and a review mode with ranked findings.
